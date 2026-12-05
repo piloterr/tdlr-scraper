@@ -161,15 +161,15 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `dba` | string |  |
 | `url` | string |  |
-| `city` | object |  |
+| `city` | null |  |
 | `name` | string |  |
 | `notes` | string[] |  |
-| `phone` | object |  |
+| `phone` | null |  |
 | `county` | string |  |
 | `status` | string |  |
 | `subtype` | string |  |
 | `detail_id` | string |  |
-| `postal_code` | object |  |
+| `postal_code` | null |  |
 | `license_type` | string |  |
 | `business_name` | string |  |
 | `license_number` | string |  |
@@ -315,23 +315,23 @@ Example response from the API reference, abridged — real values depend on the 
 | Field | Type | Description |
 |---|---|---|
 | `results[]` | object[] |  |
-| `results[].dba` | object |  |
+| `results[].dba` | null |  |
 | `results[].url` | string |  |
-| `results[].city` | object |  |
+| `results[].city` | null |  |
 | `results[].name` | string |  |
 | `results[].notes` | any[] |  |
-| `results[].phone` | object |  |
+| `results[].phone` | null |  |
 | `results[].county` | string |  |
-| `results[].status` | object |  |
-| `results[].subtype` | object |  |
+| `results[].status` | null |  |
+| `results[].subtype` | null |  |
 | `results[].detail_id` | string |  |
-| `results[].postal_code` | object |  |
+| `results[].postal_code` | null |  |
 | `results[].license_type` | string |  |
 | `results[].business_name` | string |  |
 | `results[].license_number` | string |  |
 | `results[].expiration_date` | string |  |
 | `results[].license_type_code` | string |  |
-| `results[].original_issue_date` | object |  |
+| `results[].original_issue_date` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
