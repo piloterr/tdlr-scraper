@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "city=" + Uri.EscapeDataString("Austin. One of query, city, county, or postal_code is required.");
+    "query=" + Uri.EscapeDataString("SMITH");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/tdlr/search?" + query);
 var body = await response.Content.ReadAsStringAsync();

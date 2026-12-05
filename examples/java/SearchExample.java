@@ -14,7 +14,7 @@ public class SearchExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "city=" + enc("Austin. One of query, city, county, or postal_code is required.");
+        String query = "query=" + enc("SMITH");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/tdlr/search?" + query))

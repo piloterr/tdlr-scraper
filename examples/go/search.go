@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("city", "Austin. One of query, city, county, or postal_code is required.")
+	params.Set("query", "SMITH")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/tdlr/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

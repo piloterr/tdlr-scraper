@@ -205,7 +205,7 @@ response = requests.get(
     "https://api.piloterr.com/v2/tdlr/search",
     headers={"x-api-key": os.environ["PILOTERR_API_KEY"]},
     params={
-        "city": "Austin. One of query, city, county, or postal_code is required.",
+        "query": "SMITH",
     },
     timeout=120,
 )
@@ -248,7 +248,7 @@ type TdlrLicenseSearch = {
 };
 
 const params = new URLSearchParams({
-  "city": "Austin. One of query, city, county, or postal_code is required.",
+  "query": "SMITH",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/tdlr/search?${params}`, {
@@ -269,7 +269,7 @@ POST https://api.piloterr.com/v2/tdlr/search
 x-api-key: YOUR_API_KEY
 Content-Type: application/json
 
-{"city": "Austin. One of query, city, county, or postal_code is required."}
+{"query": "SMITH"}
 ```
 </details>
 
