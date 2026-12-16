@@ -15,8 +15,8 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [TDLR License API](#tdlr-license-api) | `/v2/tdlr/license` | 1 | Fetch one TDLR license by detail id or SearchResultDetail URL, including status, subtype, DBA, and notes. |
-| [TDLR License Search API](#tdlr-license-search-api) | `/v2/tdlr/search` | 1 | Search Texas TDLR licenses by name, city, county, or ZIP. license_type such as AIRREF is required for a useful search. 25 rows per page. |
+| [TDLR License API](#tdlr-license-api) | `/v2/tdlr/license` | 100 | Fetch one TDLR license by detail id or SearchResultDetail URL, including status, subtype, DBA, and notes. |
+| [TDLR License Search API](#tdlr-license-search-api) | `/v2/tdlr/search` | 100 | Search Texas TDLR licenses by name, city, county, or ZIP. license_type such as AIRREF is required for a useful search. 25 rows per page. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one TDLR license by detail id or SearchResultDetail URL, including status, subtype, DBA, and notes.
 
-`GET | POST https://api.piloterr.com/v2/tdlr/license` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tdlr/license` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -181,7 +181,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Texas TDLR licenses by name, city, county, or ZIP. license_type such as AIRREF is required for a useful search. 25 rows per page.
 
-`GET | POST https://api.piloterr.com/v2/tdlr/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/tdlr/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -381,7 +381,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/tdlr/license` **1**, `/v2/tdlr/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/tdlr/license` **100**, `/v2/tdlr/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the TDLR License API return?
 
